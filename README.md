@@ -1,0 +1,56 @@
+# Stoic Browser
+
+A private, minimal Chromium browser for macOS — built on Electron. Deep, calm, and keyboard-first.
+
+<p align="center"><img src="build/icon.png" width="120" alt="Stoic Browser"></p>
+
+## Download
+
+Grab the latest **macOS (Apple Silicon)** build from the [Releases page](https://github.com/nikhil-vibing/cf-private-browser/releases).
+
+> The app is unsigned. On first launch, right-click the app → **Open**, or run
+> `xattr -dr com.apple.quarantine "/Applications/Stoic Browser.app"`.
+
+## Features
+
+- **Minimal, hidden-until-needed chrome** — a thin top bar whose controls reveal on hover; both side panels hidden by default.
+- **Vertical tabs, tab groups, and pinned tabs** in a collapsible, resizable sidebar.
+- **Custom new-tab page** with a time-based greeting and quick links.
+- **Chrome extensions** — install unpacked folders *or* straight from the Chrome Web Store.
+- **Downloads** with a live progress ring and an animated indicator.
+- **History** (persisted, searchable) and **find-in-page**, **zoom**.
+- **Memory Saver** — idle background tabs are discarded to reclaim RAM (Chrome-style), and restored on click.
+- **Command palette** (⌘T) and a keyboard-first shortcut system.
+
+## Develop
+
+```bash
+npm install
+npm run dev
+```
+
+## Build the macOS app
+
+```bash
+npm run build            # tsc + electron-vite build
+npx electron-builder --mac
+# → release/Stoic Browser-<version>-arm64.dmg  and  -mac.zip
+```
+
+## Tech
+
+Electron 43 · React 18 · electron-vite · per-tab `WebContentsView` · `electron-chrome-web-store`.
+
+## Keyboard shortcuts
+
+| Key | Action |
+|---|---|
+| ⌘T | Command palette / new tab |
+| ⌘L | Focus address bar |
+| ⌘B | Toggle sidebar |
+| ⌘Y | History |
+| ⌘F | Find in page |
+| ⌘R | Reload · ⌘W Close tab |
+| ⌘[ / ⌘] | Back / forward |
+| ⌘+ / ⌘− / ⌘0 | Zoom |
+| ⌘1–9 | Jump to tab |

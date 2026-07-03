@@ -1,6 +1,6 @@
 {
   "name": "stoic-browser",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Stoic Browser — a private, minimal Chromium browser with tab groups, Chrome extensions, downloads, and a memory-saver.",
   "author": "nikhil-vibing",
   "private": true,
@@ -45,6 +45,7 @@
       "output": "release",
       "buildResources": "build"
     },
+    "afterPack": "build/afterPack.cjs",
     "files": [
       "out/**/*",
       "package.json"

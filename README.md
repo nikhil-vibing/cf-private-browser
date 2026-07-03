@@ -15,10 +15,21 @@ A private, minimal Chromium browser for macOS — built on Electron. Deep, calm,
 
 ## Download
 
-Grab the latest **macOS (Apple Silicon)** build from the [Releases page](https://github.com/nikhil-vibing/cf-private-browser/releases).
+Grab the latest **macOS (Apple Silicon)** build from the [Releases page](https://github.com/nikhil-vibing/stoic-browser/releases).
 
-> The app is unsigned. On first launch, right-click the app → **Open**, or run
-> `xattr -dr com.apple.quarantine "/Applications/Stoic Browser.app"`.
+### First launch (unsigned app)
+
+The app is ad-hoc signed but **not notarized** (no paid Apple Developer account), so
+macOS Gatekeeper will warn on first launch. To open it:
+
+1. Move **Stoic Browser** to your **Applications** folder.
+2. **Right-click** the app → **Open** → **Open** in the dialog. (Only needed once.)
+
+If macOS still refuses, clear the download quarantine flag and open normally:
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/Stoic Browser.app"
+```
 
 ## Features
 
